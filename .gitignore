@@ -1,0 +1,16 @@
+# Source material the site doesn't use
+assets/Screenshot_*.jpg
+assets/IMG_*.MOV
+assets/v14044g50000d737gi7og65vfib206b0.mp4
+assets/laufey-song-exploder.mp3
+assets/concert.webp
+assets/map.webp
+assets/night.webp
+assets/tokyo.webp
+# Originals replaced by cropped copies (mud-face.jpg, paris.jpg)
+assets/photo_14_2026-11-24_20-56-25.jpg
+assets/photo_18_2026-11-24_20-56-25.jpg
+
+# Local tooling
+.claude/settings.local.json
+__pycache__/

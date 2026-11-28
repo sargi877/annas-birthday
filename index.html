@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff173">
+  <meta name="description" content="Інтерактивний альбом для Ані. Мандрівки, спільні фото, beabadoobee й бажання на біс.">
+  <meta name="referrer" content="no-referrer">
+  <title>Аню, ще кадр!</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=9">
+  <script defer src="mixtape.js?v=9"></script>
+  <script defer src="assets/three.min.js"></script>
+  <script defer src="motion.js?v=9"></script>
+  <script defer src="wish-scene.js?v=9"></script>
+  <script defer src="archive.js?v=9"></script>
+  <link rel="stylesheet" href="fun.css?v=9">
+  <script defer src="fun.js?v=9"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="3.5"/><path d="M18 10h.1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4.5 11 7.5-11 7.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zm12-.5a5 5 0 0 1 0 7m2.4-9.4a8.5 8.5 0 0 1 0 11.9"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zm12 1 5 5m0-5-5 5"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m5 16-1 4 4-1L20 7l-3-3zM14 7l3 3"/></symbol>
+    <symbol id="i-envelope" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+  </svg>
+  <a class="skip" href="#memories">Перейти до спогадів</a>
+  <header class="masthead">
+    <a class="wordmark" href="#top"><svg class="icon" aria-hidden="true"><use href="#i-mark"/></svg><span>Аню, ще кадр!</span></a>
+    <nav aria-label="Розділи">
+      <a href="#memories">Мандрівки</a>
+      <a class="nav-album" href="#album">Альбом</a>
+      <a href="#finale">Свічка</a>
+      <button class="sound" type="button" aria-label="Музика" aria-pressed="false" title="Музика"><svg class="icon" aria-hidden="true"><use href="#i-mute"/></svg><span>beabadoobee</span></button>
+    </nav>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="top">
+    <section class="replay" aria-labelledby="title">
+      <div class="stage">
+        <div class="stage-grid" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <h1 id="title"><span>Аню,</span> <em>ще кадр!</em></h1>
+          <p class="hero-greeting">З днем народження!</p>
+          <div class="hero-actions">
+            <a id="play" class="button button-ink" href="#memories"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Увімкнути музику</span></a>
+            <span class="scroll-hint" aria-hidden="true">або просто гортай</span>
+          </div>
+        </div>
+        <div class="photo-set" aria-hidden="true">
+          <div class="behind-print"><img src="assets/new_3.jpg" width="1080" height="1050" alt=""></div>
+          <div class="negative-strip"><img src="assets/new_2.jpg" width="1080" height="950" alt=""></div>
+        </div>
+        <figure class="hero-print">
+          <div class="print-paper" aria-hidden="true"></div>
+          <img class="hero-image" src="assets/photo_7_2026-11-24_20-56-25.jpg" width="1280" height="949" alt="Дві подруги сміються надворі, одна зовсім близько до камери" fetchpriority="high">
+          <span class="paper-tape" aria-hidden="true"></span>
+          <span class="paper-curl" aria-hidden="true"></span>
+          <span class="googly googly-hero" aria-hidden="true"><i></i><i></i></span>
+          <span class="spin-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="badge-ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#badge-ring">З ДНЕМ НАРОДЖЕННЯ • АНЮ • ЩЕ КАДР • </textPath></text></svg><b>✦</b></span>
+          <figcaption aria-hidden="true"></figcaption>
+        </figure>
+        <div class="portal" aria-hidden="true">
+          <img src="assets/egypt-aquarium.webp" width="1500" height="844" alt="">
+          <canvas id="current"></canvas>
+          <div class="depth-print depth-print-b"><img src="assets/kamianets-tower.webp" width="1440" height="1440" alt=""></div>
+        </div>
+        <div class="film-burn" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <div class="street-intro">
+        <div class="street" aria-hidden="true"><img src="assets/egypt-aquarium.webp" width="1500" height="844" alt=""></div>
+        <div class="street-copy wrap">
+          <p class="kicker">Кадр 01 · Мандрівки</p>
+          <h2 id="memories-title" tabindex="-1">Куди<br>занесло</h2>
+          <p>Хургада, Кам’янець, Верона, Барселона, Бодрум. Паспорт втомився, Аня ні.</p>
+        </div>
+      </div>
+      <div class="travel-paper">
+        <div class="wrap travel-prints">
+          <button class="panel print trip-turtles" type="button">
+            <img src="assets/egypt-turtles.webp" width="1500" height="844" alt="Дві морські черепахи пливуть під водою" loading="lazy">
+          </button>
+          <button class="panel print postcard-kamianets" type="button">
+            <img src="assets/kamianets.webp" width="1440" height="1440" alt="Аня дивиться на зелений каньйон у Кам’янці-Подільському" loading="lazy">
+          </button>
+          <button class="panel print trip-portrait" type="button">
+            <img src="assets/photo_29_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Портрет на тлі фортеці під ясним небом" loading="lazy">
+          </button>
+          <button class="panel print trip-verona" type="button">
+            <img src="assets/new_4.jpg" width="1080" height="940" alt="Аня з чорною парасолькою на площі перед Ареною ді Верона" loading="lazy">
+          </button>
+          <button class="panel print trip-sea" type="button">
+            <img src="assets/photo_16_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Аня стрибає на березі моря, піднявши руки" loading="lazy">
+          </button>
+          <button class="panel print trip-barcelona" type="button">
+            <img src="assets/new_6.jpg" width="1080" height="1180" alt="Аня з дорослою жінкою на пляжі в Барселоні" loading="lazy">
+          </button>
+          <button class="panel print trip-bodrum" type="button">
+            <img src="assets/new_7.jpg" width="1080" height="1230" alt="Маленька Аня в червоній сукні на пагорбі над морем у Бодрумі" loading="lazy">
+          </button>
+        </div>
+      </div>
+
+      <section class="mixtape" id="mixtape" aria-labelledby="mix-title">
+        <div class="wrap mix-grid">
+          <div class="performance-screen">
+            <canvas id="performance" aria-hidden="true"></canvas>
+          </div>
+          <div class="mix-copy">
+            <p class="kicker">Кадр 02 · Саундтрек</p>
+            <h2 id="mix-title" class="track-heading"><b class="track-name">Apple Cider</b> <span>beabadoobee</span></h2>
+            <div class="tracklist" role="group" aria-label="Пісні"><button type="button" aria-pressed="true">Apple Cider</button><button type="button" aria-pressed="false">The Perfect Pair</button><button type="button" aria-pressed="false">Glue Song</button></div>
+            <div class="track-controls">
+              <button id="play-track" class="play-disc" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Увімкнути</span></button>
+              <div class="track-meta">
+                <div class="beat-meter" aria-hidden="true"></div>
+                <input id="track-progress" type="range" min="0" max="1" value="0" step="0.1" aria-label="Позиція у треку" disabled>
+                <output id="track-time" aria-label="Час відтворення" aria-live="off">0:00 / 0:00</output>
+              </div>
+            </div>
+            <audio id="local-track" preload="none" hidden></audio>
+            <p class="mix-status" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <div class="party-tape tape-a" aria-hidden="true"><div class="party-tape-track"><span>З ДНЕМ НАРОДЖЕННЯ</span><span>✦</span><span>АНЯ — ЛЕГЕНДА</span><span>★</span><span>ЩЕ ОДИН КАДР</span><span>♥</span><span>ВЕРСІЯ 2026</span><span>✿</span><span>З ДНЕМ НАРОДЖЕННЯ</span><span>✦</span><span>АНЯ — ЛЕГЕНДА</span><span>★</span><span>ЩЕ ОДИН КАДР</span><span>♥</span><span>ВЕРСІЯ 2026</span><span>✿</span><span>З ДНЕМ НАРОДЖЕННЯ</span><span>✦</span><span>АНЯ — ЛЕГЕНДА</span><span>★</span><span>ЩЕ ОДИН КАДР</span><span>♥</span><span>ВЕРСІЯ 2026</span><span>✿</span><span>З ДНЕМ НАРОДЖЕННЯ</span><span>✦</span><span>АНЯ — ЛЕГЕНДА</span><span>★</span><span>ЩЕ ОДИН КАДР</span><span>♥</span><span>ВЕРСІЯ 2026</span><span>✿</span></div></div>
+
+      <section class="childhood" id="childhood" aria-labelledby="childhood-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Кадр 03 · Архів</p>
+            <h2 id="childhood-title">Колись <em>давно…</em></h2>
+          </div>
+          <div class="childhood-prints">
+            <button class="panel print child-print" type="button">
+              <img src="assets/photo_17_2026-11-24_20-56-25.jpg" width="591" height="1280" alt="Малеча в білому платті сидить на червоній лавці" style="--photo-crop:inset(6.5% 0 0)" loading="lazy">
+            </button>
+            <button class="panel print child-print" type="button">
+              <img src="assets/photo_19_2026-11-24_20-56-25.jpg" width="591" height="1280" alt="Дитина в рожевій сукні радісно піднімає руки" style="--photo-crop:inset(6.5% 0 8.5%)" loading="lazy">
+            </button>
+            <button class="panel print child-print" type="button">
+              <img src="assets/photo_20_2026-11-24_20-56-25.jpg" width="591" height="1280" alt="Дівчинка у жовтій футболці й обручі сидить на піску" style="--photo-crop:inset(5.5% 0 0)" loading="lazy">
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="gallery-paper" id="album">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Кадр 04 · Між мандрівками</p>
+            <h2 class="gallery-heading">Свої <em>люди</em></h2>
+          </div>
+          <div class="manga">
+            <button class="panel panel-feature" type="button">
+              <img src="assets/new_1.jpg" width="1080" height="960" alt="Дві подруги роблять селфі в дзеркалі на вулиці, Аня показує знак миру" loading="lazy">
+            </button>
+            <button class="panel panel-antenna" type="button">
+              <img src="assets/photo_4_2026-11-24_20-56-25.jpg" width="949" height="1280" alt="Дівчина із зачіскою, що стирчить угору наче антена" loading="lazy">
+            </button>
+            <button class="panel panel-joke" type="button">
+              <img src="assets/mud-face.jpg" width="960" height="1195" alt="Крупний план обличчя в темних плямах і з широко розплющеними очима" loading="lazy">
+            </button>
+            <button class="panel panel-dance" type="button">
+              <img src="assets/photo_26_2026-11-24_20-56-25.jpg" width="1024" height="1280" alt="Троє друзів позують у танцювальних позах перед будівлею ввечері" loading="lazy">
+            </button>
+            <button class="panel panel-friends" type="button">
+              <img src="assets/photo_23_2026-11-24_20-56-25.jpg" width="1280" height="960" alt="Дві подруги позують на вулиці зі знаком миру й великим дерев’яним реквізитом" loading="lazy">
+            </button>
+            <button class="courier" id="courier" type="button" aria-label="Кіт-кур’єр приніс записку">
+              <img src="assets/cat.webp" width="280" height="344" alt="" loading="lazy">
+              <span>Тобі записка</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="contact-sheet" aria-labelledby="sheet-title">
+        <div class="wrap sheet-head">
+          <p class="kicker">Кадр 05 · Решта плівки</p>
+          <h2 id="sheet-title">Не влізло в альбом</h2>
+        </div>
+        <div class="filmstrip">
+          <div class="filmstrip-track">
+            <ul class="filmstrip-set">
+              <li><img src="assets/photo_8_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Аня усміхається на тлі зелені" loading="lazy"></li>
+              <li><img src="assets/photo_6_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Аня з піднятою рукою біля ярмаркового шатра" loading="lazy"></li>
+              <li><img src="assets/photo_12_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Аня з піднятими пальцями біля обличчя" loading="lazy"></li>
+              <li><img src="assets/photo_15_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Аня спиною до камери дивиться на море, волосся розвіває вітер" loading="lazy"></li>
+              <li><img src="assets/photo_10_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Аня з білими вусами з крему на обличчі" loading="lazy"></li>
+              <li><img src="assets/photo_24_2026-11-24_20-56-25.jpg" width="960" height="1280" alt="Дві подруги позують біля дверей" loading="lazy"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="outtakes-paper">
+        <section class="wrap outtakes" aria-labelledby="outtakes-title">
+          <div>
+            <p class="kicker">Кадр 06 · Брак</p>
+            <h2 id="outtakes-title">Невдалі дублі</h2>
+            <p>Саме заради них і варто було брати камеру.</p>
+            <button id="draw-outtake" class="button button-ink" type="button"><svg class="icon" aria-hidden="true"><use href="#i-mark"/></svg><span>Витягнути кадр</span></button>
+          </div>
+          <div class="outtake-tray">
+            <div class="outtake-back" aria-hidden="true"><span>?</span></div>
+            <button id="outtake-print" class="panel print" type="button" hidden><img src="assets/photo_2_2026-11-24_20-56-25.jpg" alt=""></button>
+            <span class="outtake-status" role="status"></span>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="reel-section" aria-labelledby="reel-title">
+      <div class="wrap reel-grid">
+        <div>
+          <p class="kicker">Кадр 07 · Відео</p>
+          <h2 id="reel-title">Ще 10<br>секунд</h2>
+          <p>Коли одного кадру замало.</p>
+        </div>
+        <figure class="reel-film">
+          <video controls playsinline preload="none" width="1280" height="720" poster="assets/hallway-poster.webp" aria-label="Короткий монтаж з обіймами й рукостисканням">
+            <source src="assets/hallway-reel.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="drawing" id="drawing" aria-labelledby="drawing-title">
+      <div class="wrap drawing-grid">
+        <div>
+          <p class="kicker">Кадр 08 · Автограф</p>
+          <h2 id="drawing-title">Твій штрих</h2>
+          <p>Залиш на полях каракулю. У фіналі вона полетить разом із конфеті.</p>
+        </div>
+        <div class="sketchbook">
+          <div class="paper-surface">
+            <canvas id="sketch" tabindex="-1" aria-label="Полотно для малювання" aria-describedby="key-instructions"></canvas>
+            <span class="ink-hint" id="ink-hint">візьми олівець і черкни щось</span>
+            <span id="key-instructions">Стрілки рухають олівець. Пробіл починає і завершує штрих.</span>
+            <span class="key-cursor" aria-hidden="true"></span>
+          </div>
+          <div class="tools" role="group" aria-label="Інструменти малювання">
+            <button id="pen-toggle" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg> Олівець</button>
+            <div class="swatches" role="group" aria-label="Колір олівця">
+              <button type="button" data-ink="#c42a5c" aria-label="Малиновий" aria-pressed="true" style="--ink-color:#c42a5c"></button>
+              <button type="button" data-ink="#2a2150" aria-label="Чорнильний" aria-pressed="false" style="--ink-color:#2a2150"></button>
+              <button type="button" data-ink="#1f7a6e" aria-label="Бірюзовий" aria-pressed="false" style="--ink-color:#1f7a6e"></button>
+            </div>
+            <button id="undo" type="button" aria-label="Скасувати штрих" title="Скасувати штрих" disabled><svg class="icon" aria-hidden="true"><use href="#i-undo"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="party-tape tape-b" aria-hidden="true"><div class="party-tape-track"><span>ЗАГАДУЙ ГАРНО</span><span>✦</span><span>НЕ ДМИ НА ТОРТ ЗАРАНО</span><span>★</span><span>ТОСТ ЗА АНЮ</span><span>♥</span><span>ПЛІВКА ЩЕ НЕ СКІНЧИЛАСЬ</span><span>✿</span><span>ЗАГАДУЙ ГАРНО</span><span>✦</span><span>НЕ ДМИ НА ТОРТ ЗАРАНО</span><span>★</span><span>ТОСТ ЗА АНЮ</span><span>♥</span><span>ПЛІВКА ЩЕ НЕ СКІНЧИЛАСЬ</span><span>✿</span><span>ЗАГАДУЙ ГАРНО</span><span>✦</span><span>НЕ ДМИ НА ТОРТ ЗАРАНО</span><span>★</span><span>ТОСТ ЗА АНЮ</span><span>♥</span><span>ПЛІВКА ЩЕ НЕ СКІНЧИЛАСЬ</span><span>✿</span><span>ЗАГАДУЙ ГАРНО</span><span>✦</span><span>НЕ ДМИ НА ТОРТ ЗАРАНО</span><span>★</span><span>ТОСТ ЗА АНЮ</span><span>♥</span><span>ПЛІВКА ЩЕ НЕ СКІНЧИЛАСЬ</span><span>✿</span></div></div>
+
+    <section class="finale" id="finale" aria-labelledby="finale-title">
+      <div class="wish-backlight" aria-hidden="true"></div>
+      <canvas id="wish-stage" aria-hidden="true"></canvas>
+      <div class="wish-fallback" aria-hidden="true"><span class="wish-plinth"></span><span class="wish-cake"></span><span class="wax"></span><span class="flame"></span></div>
+      <div class="finale-content">
+        <h2 id="finale-title"><span>Загадай</span> <em>бажання.</em></h2>
+        <button class="candle" id="candle" type="button" aria-label="Загасити свічку">
+          <span class="candle-label"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg> Задути свічку</span>
+        </button>
+        <div class="finale-reveal">
+          <p class="wish-message" role="status"></p>
+          <a id="open-letter" class="button button-lemon" href="#letter" hidden><svg class="icon" aria-hidden="true"><use href="#i-envelope"/></svg> Відкрити лист</a>
+        </div>
+      </div>
+      <canvas id="burst" aria-hidden="true"></canvas>
+      <figure class="drawing-return" hidden><img alt="Твій малюнок з архіву"><figcaption>твій штрих</figcaption></figure>
+    </section>
+
+    <section id="letter" class="letter" aria-labelledby="letter-title">
+      <div class="wrap letter-grid">
+        <div class="letter-copy">
+          <h2 id="letter-title" tabindex="-1">Аню,<br>з днем<br>народження!</h2>
+          <p class="letter-line">Вставте круте привітання</p>
+          <p>Аура доти 2</p>
+          <a id="restart" href="#top" class="button button-outline"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Переграти спочатку</a>
+        </div>
+        <figure class="letter-print">
+          <img src="assets/together.webp" width="1280" height="960" alt="вот так" loading="lazy">
+          <figcaption aria-hidden="true"></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="credits">
+    <div class="wrap">
+    </div>
+  </footer>
+
+  <dialog id="photo-view" aria-labelledby="photo-title" aria-describedby="photo-note">
+    <form method="dialog"><button class="close" type="submit" aria-label="Закрити" autofocus><svg class="icon"><use href="#i-close"/></svg></button></form>
+    <div class="dialog-media"><img id="dialog-image" src="assets/lesson.webp" alt=""></div>
+    <div class="dialog-copy"><h2 id="photo-title"></h2><p id="photo-note"></p>
+      <form id="courier-code" class="courier-code" hidden>
+        <label for="courier-answer">Код із записки</label>
+        <div><input id="courier-answer" inputmode="numeric" maxlength="3" pattern="[0-9]{3}" placeholder="000" required><button type="submit">Відкрити</button></div>
+        <p id="courier-status" role="status"></p>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>
